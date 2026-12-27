@@ -10,6 +10,11 @@ I design products and build their front end myself, in TypeScript and React. I l
 - [**Lessons from book to speech**](https://github.com/VeryVerymadmike/lessons-creator-from-book-to-speech): Hebrew math lessons made from a schoolbook, read aloud on a board, with a test and a progress page for parents. JavaScript and Postgres.
 - [**Piano Guide**](https://github.com/VeryVerymadmike/piano-upload-notes-trainer): turns a piano recording into a lesson with notes, hands and fingers, and voice commands in English and Hebrew. [Try it live](https://veryverymadmike.github.io/piano-upload-notes-trainer/).
 
+**Private code, open case studies**
+
+- [**Therapy appointment & personal diary manager**](https://www.michael-livshiz.com/case-study/assistant): one place for a therapist's sessions, patients, payments and private diary, with an AI assistant on WhatsApp and the web.
+- [**English skill booster**](https://www.michael-livshiz.com/case-study/reading): English words practiced aloud on the phone, five at a time, then a short story written around them.
+
 **What I work with**
 
 - **Design:** Figma, design systems, prototypes that run as real apps, accessibility (WCAG 2.2 AA)
