@@ -10,7 +10,7 @@ I design products and build their front end myself, in TypeScript and React. I l
 
 - [**Kitten lives on wallpaper**](https://github.com/VeryVerymadmike/Kitten-lives-on-wallpaper): Gav, a cat animated in SVG and JavaScript, with WebGL fur. [Meet him live](https://veryverymadmike.github.io/Kitten-lives-on-wallpaper/?phone).
 - [**Lessons from book to speech**](https://github.com/VeryVerymadmike/lessons-creator-from-book-to-speech): Hebrew math lessons made from a schoolbook, read aloud on a board, with a test and a progress page for parents. JavaScript and Postgres.
-- [**Piano Guide**](https://github.com/VeryVerymadmike/piano-upload-notes-trainer): turns a piano recording into a lesson with notes, hands and fingers, and voice commands in English and Hebrew.
+- [**Piano Guide**](https://github.com/VeryVerymadmike/piano-upload-notes-trainer): turns a piano recording into a lesson with notes, hands and fingers, and voice commands in English and Hebrew. [Try it live](https://veryverymadmike.github.io/piano-upload-notes-trainer/).
 
 **What I work with**
 
