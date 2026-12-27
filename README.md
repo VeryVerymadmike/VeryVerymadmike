@@ -4,12 +4,13 @@ I design products and build their front end myself, in TypeScript and React. I l
 
 [**Portfolio**](https://www.michael-livshiz.com/) · [**LinkedIn**](https://www.linkedin.com/in/michael-livshiz/)
 
-[![Gav, an animated Siamese cat](https://raw.githubusercontent.com/VeryVerymadmike/GavCat/main/docs/gav.png)](https://veryverymadmike.github.io/GavCat/?phone)
+[![Gav, an animated Siamese cat](images/gav.png)](https://veryverymadmike.github.io/GavCat/?phone)
 
 **Side projects, built with Claude Code**
 
 - [**Gav**](https://github.com/VeryVerymadmike/GavCat): a cat animated in SVG and JavaScript, with WebGL fur. [Meet him live](https://veryverymadmike.github.io/GavCat/?phone).
-- [**Heshbon Board**](https://github.com/VeryVerymadmike/heshbon-board): a Hebrew math board for children, with a progress page for parents. JavaScript and Postgres.
+- [**Heshbon Board**](https://github.com/VeryVerymadmike/heshbon-board): Hebrew math lessons made from a schoolbook, read aloud on a board, with a test and a progress page for parents. JavaScript and Postgres.
+- [**Piano Guide**](https://github.com/VeryVerymadmike/piano-upload-notes-trainer): turns a piano recording into a lesson with notes, hands and fingers, and voice commands in English and Hebrew.
 
 **What I work with**
 
