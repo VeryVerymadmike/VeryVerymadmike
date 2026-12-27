@@ -4,8 +4,6 @@ I design products and build their front end myself, in TypeScript and React. I l
 
 [**Portfolio**](https://www.michael-livshiz.com/) · [**LinkedIn**](https://www.linkedin.com/in/michael-livshiz/)
 
-[![Gav, an animated Siamese cat](images/gav.png)](https://veryverymadmike.github.io/Kitten-lives-on-wallpaper/?phone)
-
 **Side projects, built with Claude Code**
 
 - [**Kitten lives on wallpaper**](https://github.com/VeryVerymadmike/Kitten-lives-on-wallpaper): Gav, a cat animated in SVG and JavaScript, with WebGL fur. [Meet him live](https://veryverymadmike.github.io/Kitten-lives-on-wallpaper/?phone).
